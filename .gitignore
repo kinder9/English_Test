@@ -1,0 +1,10 @@
+# Installed dependencies are platform-specific and must be created by Vercel.
+node_modules/
+
+# Vite production output is generated during each deployment.
+dist/
+
+# Local tooling and logs
+.vite/
+*.log
+.DS_Store
